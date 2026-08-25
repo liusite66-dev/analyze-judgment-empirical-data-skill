@@ -1,0 +1,4 @@
+interface:
+  display_name: "裁判文书实证数据分析"
+  short_description: "批量提取裁判文书字段并生成可复核数据集与离线分析报告"
+  default_prompt: "使用 $analyze-judgment-empirical-data-skill 分析这批裁判文书，并按研究问题生成实证数据和图表。"

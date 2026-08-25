@@ -1,0 +1,1 @@
+{"$schema":"https://anthropic.com/claude-code/marketplace.schema.json","name":"analyze-judgment-empirical-data-skill","owner":{"name":"liusite66-dev"},"plugins":[{"name":"analyze-judgment-empirical-data-skill","source":"./","description":"Batch-analyze Chinese judgment collections into traceable empirical datasets and offline reports."}]}
